@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f/fengtianliya/makefun-hamster-20261226/rank.svg)](https://make.fun/bounty/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f)
 [![reward](https://make.fun/badge/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f/fengtianliya/makefun-hamster-20261226/reward.svg)](https://make.fun/bounty/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f)
 
-A tiny hamster attempts to take an entire croissant home by the point. This original AI-assisted illustration ships as indexed artwork. The offline Python program checks and repacks it into a 1024 × 1024 PNG under one MiB. It uses only the Python 3 standard library and defaults to `/output`.
+A tiny hamster attempts to take an entire croissant home through a doorway barely big enough for a whisker. This original AI-assisted illustration ships as indexed artwork. The offline Python program validates and writes it as a 1024 × 1024 PNG under one MiB. It uses only the Python 3 standard library and defaults to `/output`.
 
 ## Run it
 
